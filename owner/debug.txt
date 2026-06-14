@@ -1,0 +1,28 @@
+POST DATA:
+Array
+(
+    [action] => update_restaurant
+    [rest_name] => South Spice
+    [phone] => 9000000005
+    [description] => Crispy dosas, fluffy idlis and filter coffee.
+    [address] => 22 Vallabh Vidyanagar
+    [city] => Anand
+    [cuisine_id] => 5
+    [delivery_time] => 20
+    [min_order] => 79.00
+)
+
+FILES:
+Array
+(
+    [image] => Array
+        (
+            [name] => download (31).jpg
+            [type] => image/jpeg
+            [tmp_name] => D:\XAMPP\tmp\php7312.tmp
+            [error] => 0
+            [size] => 9899
+        )
+
+)
+
